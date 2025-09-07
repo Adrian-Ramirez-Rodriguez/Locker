@@ -1,0 +1,8 @@
+This software implements encryption and decryption for files and directories using password-based
+cryptography. While care has been taken to use strong, well-known cryptographic primitives (Fernet,
+PBKDF2, scrypt), this software has NOT undergone formal security auditing or penetration testing.
+
+Users are strongly advised to:
+ - Use strong, high-entropy passwords.
+ - Avoid encrypting extremely sensitive data without additional review.
+ - Understand that software security depends on the underlying libraries and Python environment.
